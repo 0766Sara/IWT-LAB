@@ -1,0 +1,5 @@
+1.Aim:
+
+To create a college/student portal webpage with a well-organized  navigation
+menu, structured content sections, buttons,  forms,  and  feedback  messages
+using HTML, CSS, and JavaScript.

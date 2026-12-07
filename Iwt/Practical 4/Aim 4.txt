@@ -1,0 +1,5 @@
+1. Aim
+
+To develop a course information webpage using HTML5 elements such as
+ordered lists, unordered lists, nested lists, tables, hyperlinks, and
+navigation links.
